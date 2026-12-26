@@ -8,6 +8,12 @@ dependencies = [
     "black>=26.12.0",
     "isort>=9.0.2",
     "langchain>=1.7.1",
+    "langchain-core>=1.9.6",
     "langchain-google-genai>=4.6.1",
+    "langchain-postgres>=0.0.19",
+    "langchain-text-splitters>=1.2.0",
+    "langchain-unstructured>=1.1.0",
+    "psycopg[binary]>=3.3.11",
     "python-dotenv>=1.2.4",
+    "unstructured[all-docs]>=0.27.40",
 ]
